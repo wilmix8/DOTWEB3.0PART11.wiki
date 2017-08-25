@@ -106,5 +106,5 @@ NSTAR -J$  is  also  a part  of  JDollarPArt2
 
 
 
-Technology code: 22  since 22 latest  technologies  are  most  important
+Technology code: 20 since 20 latest  technologies  are  most  important
 for  solving  complex  problems.
